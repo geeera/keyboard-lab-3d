@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keyboard lab</title>
+  <meta name="description" content="A 3D keyboard configurator built with Three.js. Watch the keyboard assemble from its parts, change the colours and type on it with your own keyboard." />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <canvas id="scene" aria-label="3D model of the keyboard"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <header>
+    <h1>Build a keyboard, then type on it</h1>
+    <p>Pet project, nothing is for sale. Drag to turn, press your own keys to play.</p>
+  </header>
+  <p class="fallback">This demo needs WebGL 2, and your browser has it turned off.</p>
+  <aside id="panel" aria-label="Configuration">
+    <fieldset><legend>Keycaps</legend><div id="caps"></div></fieldset>
+    <fieldset><legend>Case</legend><div id="finish"></div></fieldset>
+    <fieldset><legend>Switches <span id="feel"></span></legend><div id="switches"></div></fieldset>
+  </aside>
+  <footer>
+    <output id="price"></output>
+    <input id="assembly" type="range" min="0" max="1" step="0.001" value="0" aria-label="Assembly" />
+    <button id="assemble" type="button">Take apart</button>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
